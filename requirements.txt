@@ -1,0 +1,8 @@
+Flask>=2.0
+requests>=2.25
+openai>=1.2.0
+streamlit>=1.0
+python-dotenv>=0.19
+twilio>=7.0
+openai-whisper>=20230314
+
